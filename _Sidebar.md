@@ -1,3 +1,9 @@
 ## [Homepage](https://github.com/likeblood/SmartMed/wiki/)
 
 >[Documetation](https://github.com/likeblood/SmartMed/wiki/)
+
+  - [4. Часть по разработке](https://github.com/likeblood/SmartMed/wiki/dev)
+
+   - [4.1 GUI](https://github.com/likeblood/SmartMed/wiki/GUI)
+   
+   - [4.2 Backend](https://github.com/likeblood/SmartMed/wiki/backend)
