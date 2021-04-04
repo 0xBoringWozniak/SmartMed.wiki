@@ -10,7 +10,7 @@
 
 
 Пример:
-```ruby
+```python
 #менеджером контекста открываем словарь на чтение
 with open('settings.py', 'rb') as f: 
     data = pickle.load(f)
@@ -29,7 +29,7 @@ with open('settings.py', 'wb') as f:
 
 Связывается объект PyQt5 c методом, в котором будет реализована логика, следующим образом:
 
-```ruby
+```python
 def __build_buttons(self):
     #связываю кнопки pushButtonBack и pushButtonNext с методами back и next
     self.pushButtonBack.clicked.connect(self.back)
