@@ -7,3 +7,4 @@
      - [4.1 GUI](https://github.com/likeblood/SmartMed/wiki/GUI)
    
      - [4.2 Backend](https://github.com/likeblood/SmartMed/wiki/backend)
+       -[4.2.1](https://github.com/likeblood/SmartMed/wiki/general_info)
