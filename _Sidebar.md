@@ -5,9 +5,21 @@
   - [4. Часть по разработке](https://github.com/likeblood/SmartMed/wiki/dev)
 
      - [4.1 GUI](https://github.com/likeblood/SmartMed/wiki/GUI)
+
+       - [4.1.1 Overview. Архитектура](https://github.com/likeblood/SmartMed/wiki/gui_architecture)
+
+       - [4.1.2 Основные элементы и методы](https://github.com/likeblood/SmartMed/wiki/gui_elements_and_methods)
+
+       - [4.1.3 Интеграции](https://github.com/likeblood/SmartMed/wiki/gui_integrations)
+
+       - [4.1.4 Future improve](https://github.com/likeblood/SmartMed/wiki/gui_future_improve)
    
      - [4.2 Backend](https://github.com/likeblood/SmartMed/wiki/backend)
+
        - [4.2.1](https://github.com/likeblood/SmartMed/wiki/general_info)
+
        - [4.2.2 Модули](https://github.com/likeblood/SmartMed/wiki/modules)
+
          - [4.2.2.1 Модуль описательной статисики](https://github.com/likeblood/SmartMed/wiki/statistical_analysis)
+
          - [4.2.2.2 Модуль биоэквивалентности](https://github.com/likeblood/SmartMed/wiki/bioequivalence)
