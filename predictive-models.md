@@ -19,7 +19,9 @@
 
 **Модель**
 
-Математическая модель содержится в классах `LinearRegressionModel`, `LogisticRegressionModel` и `PolynomialRegressionModel` для множественной линейной, логистической и полиномиальной регрессии соответственно и вызывается по необходимости в методах классов `LinearRegressionDashboard`, `LogisticRegressionDashboard` и `PolynomRegressionDashboard`. Математическая модель ROC-анализа содержится непосредственно в методах класса `ROC`.
+Математическая модель содержится в классах `LinearRegressionModel`, `LogisticRegressionModel` и `PolynomialRegressionModel` для множественной линейной, логистической и полиномиальной регрессии соответственно и вызывается по необходимости в методах классов `LinearRegressionDashboard`, `LogisticRegressionDashboard` и `PolynomRegressionDashboard`. 
+
+Математическая модель ROC-анализа содержится непосредственно в методах класса `ROC`.
 
 
 **Дашборд**
