@@ -23,3 +23,5 @@
          - [4.2.2.1 Модуль описательной статисики](https://github.com/likeblood/SmartMed/wiki/statistical_analysis)
 
          - [4.2.2.2 Модуль биоэквивалентности](https://github.com/likeblood/SmartMed/wiki/bioequivalence)
+
+         - [4.2.2.2 Модуль биоэквивалентности](https://github.com/likeblood/SmartMed/wiki/predictive-models)
