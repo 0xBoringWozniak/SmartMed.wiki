@@ -1,6 +1,8 @@
 ## [Homepage](https://github.com/likeblood/SmartMed/wiki/)
 
 >[Documetation](https://github.com/likeblood/SmartMed/wiki/)
+  - [3. Devops часть](https://github.com/likeblood/SmartMed/wiki/dev)
+     - [3.1 Виртуальное окружение и консольный запуск](https://github.com/likeblood/SmartMed/wiki/dev)
 
   - [4. Часть по разработке](https://github.com/likeblood/SmartMed/wiki/dev)
 
