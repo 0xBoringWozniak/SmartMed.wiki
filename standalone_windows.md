@@ -17,7 +17,7 @@
 ---
 ## Виды сборок
 
-* Onefile
+* OneFile
 
 PyInstaller может собрать скрипт и все его зависимости в один исполняемый файл под названием SmartMed (SmartMed.exe в Windows).
 
@@ -31,4 +31,59 @@ PyInstaller может собрать скрипт и все его зависи
 
 ## Установка и использование Pyinstaller 
 
-Pyinstller может быть установлен с использованием pip: ```pip install pyinstaller```, очень важно, что бы при при сборке приложения версия Pyinstaller была не ниже 4.2
+Pyinstller может быть установлен с использованием pip: ```pip install pyinstaller```, очень важно, что бы при при сборке приложения версия Pyinstaller была не ниже 4.2. перейдем непосредственно к сборке.Для начала перейдите в дерикторию проекта.Далее мы будем использовать onefile сборку. при помощи команды ```pyinstaller SmartMedApp/__main__.py```, после чего создается стандтный файл ```__main__.spec``` данный файл далльше нам понадобится для настройки сборки, именно в нем описывается весь сценарий сборки.
+
+* Spec file
+
+в spec имеется 5 класс:```Analysis```,```Exe```,```pyz```,```BUNDLE```,```Collect```.
+
+* ```Analysis```
+Первый который нам необходимо рассмотреть, его параметры отвечают за данные необходимые при сборке, поэтому нам необходимо добавить в ```datas``` пакеты которые не были найденны(записываем мы их списком):```datas=[('/Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/dash_table', 'dash_table'),
+             ('/Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/dash_core_components', 'dash_core_components'),
+             ('/Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/dash_html_components', 'dash_html_components'),
+             ('/Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/plotly', 'plotly'),
+             ('/Library/Frameworks/Python.framework/Versions/3.8/lib/python3.8/site-packages/dash_renderer', 'dash_renderer')],```  
+
+* ```pyz```
+Данный класс мы никак не изменяем, для всех сборок он одинаков
+
+
+* ```EXE```
+
+Класс над которым мы будем работать больше всего(он отвечает не посредственно за сам SmartMed.exe).В данном классе необходило наличие:
+``` a.scripts,
+    a.binaries,
+    a.zipfiles,
+    a.datas,
+    [],
+    exclude_binaries=True
+TOOL TIP: сборка в случае onefile не должна содержать ```collector```, однако вместо того что бы удалять его можно добавить параметр ```runtime_tmpdir=None```
+
+параметор ```name``` отвечает за название экзешника поэтому мы его меняем с```__main__``` на ```SmartMed```
+
+параметр ```consle``` запускает терминал при запуске приложения, удобен при отладки первых сборок, можно посмотреть где ломается программа при неверной сборке, однако для рабочего приложения мы данный параметр отключаем ```console=False```
+
+Параметр ```icon```- отвечает за иконку(должен лежать в одной папке с spec file для windows используем .jpg, для MacOs .icns) icon=icon.icns/jpg
+
+
+* ```app```
+
+Данный класс нам понадобится для настройти разрешения(нам необходимо добавить поддержку высокого разрешения)
+
+это делается добавлением параметров:
+
+```app = BUNDLE(exe,
+     name='SmartMed',
+     icon=icon.jpg,
+     bundle_identifier=None
+     info_plist={
+        'NSHighResolutionCapable': 'True'
+        },
+     )```
+
+
+## Рабочая сборка 
+
+После всех манимуляций и добавления нового сценария сборки необходимо собрать приложение используя данный сценарий:
+
+ >`pyinstaller --clean __main__.spec`
