@@ -9,7 +9,7 @@
 
      - [3.3 сборка](https://github.com/likeblood/SmartMed/wiki/dev)
 
-       - [3.3.1 Сборка standalone Windowes](https://github.com/likeblood/SmartMed/wiki/standalone_windows)
+       - [3.3.1 Сборка standalone](https://github.com/likeblood/SmartMed/wiki/standalon)
 
   - [4. Часть по разработке](https://github.com/likeblood/SmartMed/wiki/dev)
 
