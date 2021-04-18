@@ -3,11 +3,11 @@
 >[Documetation](https://github.com/likeblood/SmartMed/wiki/)
   - [3. Devops часть](https://github.com/likeblood/SmartMed/wiki/dev)
 
-     - [3.1 Виртуальное окружение и консольный запуск](https://github.com/likeblood/SmartMed/wiki/dev)
+     - [3.1 Виртуальное окружение и консольный запуск](https://github.com/likeblood/SmartMed/wiki/dev_console)
 
-     - [3.2 Логирование и тестирование](https://github.com/likeblood/SmartMed/wiki/dev)
+     - [3.2 Логирование и тестирование](https://github.com/likeblood/SmartMed/wiki/dev_log)
 
-     - [3.3 сборка](https://github.com/likeblood/SmartMed/wiki/dev)
+     - [3.3 сборка](https://github.com/likeblood/SmartMed/wiki/dev_standalone)
 
        - [3.3.1 Сборка standalone](https://github.com/likeblood/SmartMed/wiki/standalon)
 
