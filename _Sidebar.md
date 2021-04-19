@@ -17,7 +17,7 @@
 
      - [4.1 GUI.](https://github.com/likeblood/SmartMed/wiki/GUI)
 
-       - [4.1.1 Overview. Архитектура](https://github.com/likeblood/SmartMed/wiki/Архитектура-пользовательского-интерфейса.
+       - [4.1.1 Overview. Архитектура](https://github.com/likeblood/SmartMed/wiki/Архитектура-пользовательского-интерфейса.(
 
        - [4.1.2 Основные элементы и методы.](https://github.com/likeblood/SmartMed/wiki/gui_elements_and_methods)
 
