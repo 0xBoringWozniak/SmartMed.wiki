@@ -2,37 +2,37 @@
 
 >[Documetation](https://github.com/likeblood/SmartMed/wiki/)
   - [1. Overview. Архитектура-проекта. Основные модулии и абстракции.](https://github.com/likeblood/SmartMed/wiki/1.-Overview.-Архитектура-проекта.-Основные-модулии-и-абстракции.)
-  - [2. Технологии и библиотеки](https://github.com/likeblood/SmartMed/wiki/Технологии-и-библиотеки.)
-  - [3. Devops часть](https://github.com/likeblood/SmartMed/wiki/DevOps)
+  - [2. Технологии и библиотеки.](https://github.com/likeblood/SmartMed/wiki/Технологии-и-библиотеки.)
+  - [3. DevOps.](https://github.com/likeblood/SmartMed/wiki/DevOps)
 
-     - [3.1 Виртуальное окружение и консольный запуск](https://github.com/likeblood/SmartMed/wiki/dev_console)
+     - [3.1 Виртуальное окружение и консольный запуск.](https://github.com/likeblood/SmartMed/wiki/dev_console)
 
-     - [3.2 Логирование и тестирование](https://github.com/likeblood/SmartMed/wiki/dev_log)
+     - [3.2 Логирование и тестирование.](https://github.com/likeblood/SmartMed/wiki/dev_log)
 
-     - [3.3 сборка](https://github.com/likeblood/SmartMed/wiki/dev_standalone)
+     - [3.3 Сборка приложения.](https://github.com/likeblood/SmartMed/wiki/dev_standalone)
 
-       - [3.3.1 Сборка standalone](https://github.com/likeblood/SmartMed/wiki/standalon)
+       - [3.3.1 Сборка standalone.](https://github.com/likeblood/SmartMed/wiki/standalon)
 
-  - [4. Часть по разработке](https://github.com/likeblood/SmartMed/wiki/dev)
+  - [4. Разработка.](https://github.com/likeblood/SmartMed/wiki/dev)
 
-     - [4.1 GUI](https://github.com/likeblood/SmartMed/wiki/GUI)
+     - [4.1 GUI.](https://github.com/likeblood/SmartMed/wiki/GUI)
 
        - [4.1.1 Overview. Архитектура](https://github.com/likeblood/SmartMed/wiki/gui_architecture)
 
-       - [4.1.2 Основные элементы и методы](https://github.com/likeblood/SmartMed/wiki/gui_elements_and_methods)
+       - [4.1.2 Основные элементы и методы.](https://github.com/likeblood/SmartMed/wiki/gui_elements_and_methods)
 
-       - [4.1.3 Интеграции](https://github.com/likeblood/SmartMed/wiki/gui_integrations)
+       - [4.1.3 Интеграции.](https://github.com/likeblood/SmartMed/wiki/gui_integrations)
 
-       - [4.1.4 Future improve](https://github.com/likeblood/SmartMed/wiki/gui_future_improve)
+       - [4.1.4 Future improve.](https://github.com/likeblood/SmartMed/wiki/gui_future_improve)
    
-     - [4.2 Backend](https://github.com/likeblood/SmartMed/wiki/backend)
+     - [4.2 Backend.](https://github.com/likeblood/SmartMed/wiki/backend)
 
        - [4.2.1](https://github.com/likeblood/SmartMed/wiki/general_info)
 
-       - [4.2.2 Модули](https://github.com/likeblood/SmartMed/wiki/modules)
+       - [4.2.2 Модули.](https://github.com/likeblood/SmartMed/wiki/modules)
 
-         - [4.2.2.1 Модуль описательной статисики](https://github.com/likeblood/SmartMed/wiki/statistical_analysis)
+         - [4.2.2.1 Модуль описательной статисики.](https://github.com/likeblood/SmartMed/wiki/statistical_analysis)
 
-         - [4.2.2.2 Модуль биоэквивалентности](https://github.com/likeblood/SmartMed/wiki/bioequivalence)
+         - [4.2.2.2 Модуль биоэквивалентности.](https://github.com/likeblood/SmartMed/wiki/bioequivalence)
 
-         - [4.2.2.3 Модуль предсказательных моделей](https://github.com/likeblood/SmartMed/wiki/predictive-models)
+         - [4.2.2.3 Модуль предсказательных моделей.](https://github.com/likeblood/SmartMed/wiki/predictive-models)
