@@ -27,7 +27,7 @@
    
      - [4.2 Backend.](https://github.com/likeblood/SmartMed/wiki/backend)
 
-       - [4.2.1 Модули.](https://github.com/likeblood/SmartMed/wiki/modules)
+       - [4.2.1 Модули.](https://github.com/likeblood/SmartMed/wiki/Модули.)
 
          - [4.2.1.1 Модуль описательной статисики.](https://github.com/likeblood/SmartMed/wiki/Модуль-описательной-статистики.)
 
