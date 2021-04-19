@@ -29,8 +29,8 @@
 
        - [4.2.1 Модули.](https://github.com/likeblood/SmartMed/wiki/modules)
 
-         - [4.2.1.1 Модуль описательной статисики.](https://github.com/likeblood/SmartMed/wiki/statistical_analysis)
+         - [4.2.1.1 Модуль описательной статисики.](https://github.com/likeblood/SmartMed/wiki/Модуль-описательной-статистики.)
 
-         - [4.2.1.2 Модуль биоэквивалентности.](https://github.com/likeblood/SmartMed/wiki/bioequivalence)
+         - [4.2.1.2 Модуль биоэквивалентности.](https://github.com/likeblood/SmartMed/wiki/Модуль-биоэквивалентности.)
 
          - [4.2.1.3 Модуль предсказательных моделей.](https://github.com/likeblood/SmartMed/wiki/predictive-models)
