@@ -19,9 +19,9 @@
 
        - [4.1.1 Overview. Архитектура](https://github.com/likeblood/SmartMed/wiki/Архитектура-пользовательского-интерфейса.)
 
-       - [4.1.2 Основные элементы и методы.](https://github.com/likeblood/SmartMed/wiki/gui_elements_and_methods)
+       - [4.1.2 Основные элементы и методы.](https://github.com/likeblood/SmartMed/wiki/Основные-элементы-и-методы-разработки-пользовательского-интерфейса.)
 
-       - [4.1.3 Интеграции.](https://github.com/likeblood/SmartMed/wiki/gui_integrations)
+       - [4.1.3 Интеграции.](https://github.com/likeblood/SmartMed/wiki/Интеграции.)
 
        - [4.1.4 Future improve.](https://github.com/likeblood/SmartMed/wiki/gui_future_improve)
    
