@@ -27,12 +27,10 @@
    
      - [4.2 Backend.](https://github.com/likeblood/SmartMed/wiki/backend)
 
-       - [4.2.1](https://github.com/likeblood/SmartMed/wiki/general_info)
+       - [4.2.1 Модули.](https://github.com/likeblood/SmartMed/wiki/modules)
 
-       - [4.2.2 Модули.](https://github.com/likeblood/SmartMed/wiki/modules)
+         - [4.2.1.1 Модуль описательной статисики.](https://github.com/likeblood/SmartMed/wiki/statistical_analysis)
 
-         - [4.2.2.1 Модуль описательной статисики.](https://github.com/likeblood/SmartMed/wiki/statistical_analysis)
+         - [4.2.1.2 Модуль биоэквивалентности.](https://github.com/likeblood/SmartMed/wiki/bioequivalence)
 
-         - [4.2.2.2 Модуль биоэквивалентности.](https://github.com/likeblood/SmartMed/wiki/bioequivalence)
-
-         - [4.2.2.3 Модуль предсказательных моделей.](https://github.com/likeblood/SmartMed/wiki/predictive-models)
+         - [4.2.1.3 Модуль предсказательных моделей.](https://github.com/likeblood/SmartMed/wiki/predictive-models)
