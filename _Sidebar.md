@@ -33,4 +33,4 @@
 
          - [4.2.1.2 Модуль биоэквивалентности.](https://github.com/likeblood/SmartMed/wiki/Модуль-биоэквивалентности.)
 
-         - [4.2.1.3 Модуль предсказательных моделей.](https://github.com/likeblood/SmartMed/wiki/predictive-models)
+         - [4.2.1.3 Модуль предсказательных моделей.](https://github.com/likeblood/SmartMed/wiki/Модуль-предсказательных-моделей.)
