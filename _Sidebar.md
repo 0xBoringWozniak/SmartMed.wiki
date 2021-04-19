@@ -5,7 +5,7 @@
   - [2. Технологии и библиотеки.](https://github.com/likeblood/SmartMed/wiki/Технологии-и-библиотеки.)
   - [3. DevOps.](https://github.com/likeblood/SmartMed/wiki/DevOps)
 
-     - [3.1 Виртуальное окружение и консольный запуск.](https://github.com/likeblood/SmartMed/wiki/dev_console)
+     - [3.1 Виртуальное окружение и консольный запуск.](https://github.com/likeblood/SmartMed/wiki/Запуск-приложения-из-консоли.)
 
      - [3.2 Логирование и тестирование.](https://github.com/likeblood/SmartMed/wiki/Тестирование-и-логирование.)
 
