@@ -3,7 +3,7 @@
 >[Documetation](https://github.com/likeblood/SmartMed/wiki/)
   - [1. Overview. Архитектура-проекта. Основные модулии и абстракции.](https://github.com/likeblood/SmartMed/wiki/1.-Overview.-Архитектура-проекта.-Основные-модулии-и-абстракции.)
   - [2. Технологии и библиотеки](https://github.com/likeblood/SmartMed/wiki/Технологии-и-библиотеки.)
-  - [3. Devops часть](https://github.com/likeblood/SmartMed/wiki/dev_kl)
+  - [3. Devops часть](https://github.com/likeblood/SmartMed/wiki/DevOps)
 
      - [3.1 Виртуальное окружение и консольный запуск](https://github.com/likeblood/SmartMed/wiki/dev_console)
 
