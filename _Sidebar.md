@@ -13,7 +13,7 @@
 
        - [3.3.1 Сборка standalone.](https://github.com/likeblood/SmartMed/wiki/Standalone-сборка-приложения.)
 
-  - [4. Разработка.](https://github.com/likeblood/SmartMed/wiki/dev)
+  - [4. Разработка.](https://github.com/likeblood/SmartMed/wiki/Разработка.)
 
      - [4.1 GUI.](https://github.com/likeblood/SmartMed/wiki/GUI)
 
