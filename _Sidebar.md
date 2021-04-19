@@ -7,11 +7,11 @@
 
      - [3.1 Виртуальное окружение и консольный запуск.](https://github.com/likeblood/SmartMed/wiki/dev_console)
 
-     - [3.2 Логирование и тестирование.](https://github.com/likeblood/SmartMed/wiki/dev_log)
+     - [3.2 Логирование и тестирование.](https://github.com/likeblood/SmartMed/wiki/Тестирование-и-логирование.)
 
      - [3.3 Сборка приложения.](https://github.com/likeblood/SmartMed/wiki/Standalone-сборка-приложения.)
 
-       - [3.3.1 Сборка standalone.](https://github.com/likeblood/SmartMed/wiki/standalon)
+       - [3.3.1 Сборка standalone.](https://github.com/likeblood/SmartMed/wiki/Standalone-сборка-приложения.)
 
   - [4. Разработка.](https://github.com/likeblood/SmartMed/wiki/dev)
 
