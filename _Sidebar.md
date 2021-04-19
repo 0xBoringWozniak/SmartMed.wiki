@@ -23,7 +23,7 @@
 
        - [4.1.3 Интеграции.](https://github.com/likeblood/SmartMed/wiki/Интеграции.)
 
-       - [4.1.4 Future improve.](https://github.com/likeblood/SmartMed/wiki/gui_future_improve)
+       - [4.1.4 Future improve.](https://github.com/likeblood/SmartMed/wiki/Возможное-улучшение-пользовательского-интерфейса.)
    
      - [4.2 Backend.](https://github.com/likeblood/SmartMed/wiki/backend)
 
